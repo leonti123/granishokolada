@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#063c34">
+<title>Грани Шоколада · Авторские конфеты Марины Гришановой в Нижнем Новгороде</title>
+<meta name="description" content="Шоколадные подарки ручной работы в Нижнем Новгороде. Найдите свою начинку на карте вкусов и выберите подарок с доставкой по России.">
+<link rel="icon" href="mark.svg">
+<link rel="preload" as="image" href="img/tree.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/cormorantgaramond-600-cyrillic.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/golostext-cyrillic.woff2">
+<link rel="stylesheet" href="style.css?v=1">
+<script src="early.js?v=1"></script><script defer src="data.js?v=1"></script><script defer src="app.js?v=1"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".32"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#1d0a02" stop-opacity=".28"/></linearGradient>
+<symbol id="gem" viewBox="0 0 64 64"><path d="M32 1 59 17 59 47 32 63 5 47 5 17Z M32 1 45 24 59 47 32 47 5 47 19 24Z M5 17 32 17 59 17 32 63Z M5 17 32 47 59 17M5 47 32 17 59 47M32 1V63"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.6 12.3C-2 6 6 0 12 6.4 18 0 26 6 20.4 12.3Z"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 8H20L21 22H3ZM8 10V6a4 4 0 018 0v4"/></symbol>
+<symbol id="qr" viewBox="0 0 24 24"><path d="M2 2h7v7H2zM15 2h7v7h-7zM2 15h7v7H2zM14 13v4h4v5m4-9v2m0 4v3h-1m-6 0h-2M5 5h1v1H5zm13 0h1v1h-1zM5 18h1v1H5z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1116 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="hand" viewBox="0 0 24 24"><path d="M8 10a5 5 0 115-1M9 17V6a1.6 1.6 0 013 0v6q2-3 3 0 2-2 3 1 3-1 3 2v3l-2 4H9l-5-7q0-3 3-1Z"/></symbol>
+</svg>
+<div id="banner" data-panel="look" hidden></div>
+<div class="demo">Демонстрационный макет · Заявки получает разработчик</div>
+<main>
+<div class="stage">
+<header class="wrap">
+<a href="#top" class="brand"><svg><use href="#gem"/></svg><x-t data-t="brand">Грани Шоколада</x-t></a>
+<nav id="menu"><a href="#mix"><x-t data-t="nav.mix">Собрать коробку</x-t></a><a href="#collection"><x-t data-t="nav.goods">Подарки</x-t></a><a href="#business"><x-t data-t="nav.corp">Компаниям</x-t></a><a href="#author"><x-t data-t="nav.author">О шоколатье</x-t></a><a href="#study"><x-t data-t="nav.study">Обучение</x-t></a><a href="#delivery"><x-t data-t="nav.delivery">Доставка</x-t></a></nav>
+<button class="basket"><svg><use href="#bag"/></svg> <span>Мой заказ</span> <b id="count">0</b></button>
+<button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Меню"><i></i><i></i></button>
+</header>
+<section class="hero wrap">
+<div class="intro">
+<div class="city"><svg><use href="#pin"/></svg> <x-t data-t="hero.city">Нижний Новгород</x-t></div>
+<h1 data-t="hero.title">Ёлочные игрушки<br>из шоколада</h1>
+<p data-t="hero.text">11 конфет, расписанных вручную какао-маслом. Три начинки в одной подарочной коробке.</p>
+</div>
+<div class="magic">
+<div id="box" class="tree"></div>
+<div class="taste" aria-live="polite"></div>
+<p class="season" data-t="map.note">Начинки коллекции 2026–2027. Каждый год Марина придумывает новые.</p>
+</div>
+<div class="buy">
+<div><button class="gold" id="orderTree"><svg><use href="#bag"/></svg><x-t data-t="hero.btn">Выбрать набор</x-t></button><strong id="heroPrice"></strong></div>
+<button class="share"><svg><use href="#qr"/></svg><x-t data-t="hero.share">Карта вкусов в подарок</x-t></button>
+</div>
+</section>
+</div>
+<section class="wrap section" id="mix">
+<div class="headline"><h2 data-t="mix.title">Соберите свою коробку</h2><p data-t="mix.text">Выберите от 4 до 48 конфет одного вида. Каждая начинка показана в разрезе. Вкусы можно сочетать или доверить выбор Марине.</p></div>
+<div class="mixes"></div>
+</section>
+<section class="wrap section" id="collection">
+<div class="headline"><h2 data-t="goods.title">Шоколадные подарки</h2><button id="saved" aria-pressed="false"><svg><use href="#heart"/></svg>Избранное <span>0</span></button></div>
+<div id="groups"></div>
+<div class="tools">
+<select id="recipient"></select>
+<label>до <input type="number" inputmode="numeric" id="budget" min="0" placeholder="любой суммы" aria-label="Бюджет на один подарок"> ₽</label>
+<input type="search" id="search" placeholder="Название или вкус" aria-label="Поиск подарков">
+</div>
+<div class="results"><p id="result" aria-live="polite"></p><button id="reset" hidden>Сбросить</button>
+<select id="sort" aria-label="Сортировка"><option value="">По подборкам</option><option value="1">Сначала дешевле</option><option value="-1">Сначала дороже</option></select></div>
+<p id="info" hidden></p>
+<div id="items"></div>
+<div class="more"><button class="outline" id="more">Показать ещё</button></div>
+</section>
+<section class="business" id="business">
+<div class="wrap pair"><img data-img="business" fetchpriority="low" loading="lazy" alt="Подарки для компаний">
+<div><h2 data-t="corp.title">Подарки с вашим логотипом</h2>
+<p data-t="corp.one">Для сотрудников, клиентов и партнёров. Подберу шоколад и начинки, согласую с вами упаковку. Логотип можно нанести на сам шоколад.</p>
+<p data-t="corp.two">Работаю с ИП и юридическими лицами по договору, выставляю счёт. Корпоративные подарки у меня заказывали «Газпром» и «Ростелеком».</p>
+<button class="gold" id="corp"><x-t data-t="corp.btn">Обсудить тираж</x-t></button></div></div>
+</section>
+<section class="wrap section" id="author">
+<div class="pair">
+<img data-img="author" alt="Марина Гришанова, шоколатье" fetchpriority="low" loading="lazy">
+<div><div class="city" data-t="author.kick">Шоколатье из Нижнего Новгорода</div><h2 data-t="author.name">Марина Гришанова</h2>
+<p data-t="author.one">По образованию я дизайнер, по призванию художник. Сама придумываю рецептуры, рисую коробки и расписываю конфеты какао-маслом.</p>
+<p data-t="author.two">Работаю только с премиальным шоколадом. Делаю подарочные боксы, цветы из шоколада и тематические наборы для любого повода.</p>
+<a class="line vkLink" target="_blank" rel="noopener"><x-t data-t="author.link">Мастерская ВКонтакте</x-t> ↗</a></div>
+</div>
+<div class="fame"><img data-img="award" loading="lazy" alt="Шоколадная картина Марины, кубок, медали и наборы конфет">
+<div><h3 data-t="author.fame">Награды и признание</h3><div id="awards" data-panel="awards"></div></div></div>
+</section>
+<section class="voices" id="reviews"><div class="wrap">
+<div class="ribbon"><svg><use href="#gem"/></svg></div><h2 data-t="reviews.title">Отзывы покупателей</h2><div class="quotes" data-panel="reviews" aria-live="polite"></div>
+<div class="turn"><button id="prev" aria-label="Предыдущий отзыв">←</button><span id="index"></span><button id="next" aria-label="Следующий отзыв">→</button></div></div></section>
+<section class="wrap section" id="study"><h2 data-t="study.title">Научиться у Марины</h2><div class="study"></div></section>
+<section id="delivery" class="wrap section"><div><h2 data-t="delivery.title">Заказ и доставка</h2><p data-t="delivery.text">Нижний Новгород и отправка по России</p><div id="contacts" data-panel="contacts"></div></div>
+<div id="answers" data-panel="faq"></div></section>
+</main>
+<footer><div class="wrap"><a href="#top" class="brand"><svg><use href="#gem"/></svg><x-t data-t="brand">Грани Шоколада</x-t></a><span data-t="footer">Шоколадное ателье Марины Гришановой</span><button class="basket"><svg><use href="#bag"/></svg> Мой заказ</button></div></footer>
+<button class="basket" id="dock" hidden><svg><use href="#bag"/></svg>Мой заказ <b>0</b></button>
+<dialog id="modal" aria-labelledby="modalName"><button class="close" aria-label="Закрыть">×</button><div id="body"></div></dialog>
+<dialog id="zoom" aria-label="Начинка крупно"><button class="close" aria-label="Закрыть">×</button><img alt=""><p></p></dialog>
+</body></html>
