@@ -388,7 +388,7 @@ function checkout(){
   controls.forEach(x=>x.disabled=true);pending=true
   let ok=false
   try{
-   const res=await fetch(LEAD_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload),signal:AbortSignal.timeout(28000)})
+   const res=await window.bookRequest(payload,field.date.value,LEAD_URL)
    ok=res.ok&&(await res.json()).ok===true
   }catch{}
   pending=false;controls.forEach(x=>x.disabled=false);button.textContent='Отправить демо-заявку'
